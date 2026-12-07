@@ -52,5 +52,11 @@
     "funcId": 10300,
     "id": 19,
     "type": "information"
+  },
+  {
+    "channels": "App Store",
+    "funcId": 20070,
+    "id": 21,
+    "type": "billing_shop_to_web"
   }
 ]
