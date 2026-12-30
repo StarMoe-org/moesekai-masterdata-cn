@@ -73,6 +73,15 @@
     "seq": 600
   },
   {
+    "assetbundleName": "ab_gacha_tab_14",
+    "childGachaIds": [
+      913,
+      914
+    ],
+    "id": 128,
+    "seq": 600
+  },
+  {
     "assetbundleName": "ab_gacha_tab_3001",
     "childGachaIds": [
       10004,
